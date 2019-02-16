@@ -1,1 +1,6 @@
-This is a serverless content hosting system that I mangled from an older project that I had written for automating code grading. I have a frontend that's incomplete that I use to interface with it, but it's very incomplete(it's missing a frontend for viewing viewer analytics). The data is being stored in a DynamoDB table, but I have to learn more react to actually be able to do any data visualization with it.
+* Build Frontend
+* Wait for AWS Timestream to launch
+* Add Analytics APIs
+* Make createAsset() user.file_count transactional(Compare-and-Increment)
+* Create TravisCI unit testing
+* Build full auto-deploying script
